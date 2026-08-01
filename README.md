@@ -4,7 +4,7 @@ The governance model for the Mixley protocol.
 
 ## Status
 
-**Draft — activated at token launch.** The MIX token is not yet distributed, so no voting is live. This repository publishes the model so contributors can see how decisions will be made once the token is live.
+**Draft - activated at token launch.** The MIX token is not yet distributed, so no voting is live. This repository publishes the model so contributors can see how decisions will be made once the token is live.
 
 ## Principles
 
@@ -24,7 +24,7 @@ The governance model for the Mixley protocol.
 - One staked MIX = one vote, for the duration of the stake lock
 - A quorum of 5% of staked MIX is required for a vote to be valid
 - A simple majority of cast votes accepts a proposal
-- A 67% supermajority is required for changes to the protocol parameters, the treasury policy, or this governance model itself
+- A 67% supermajority is required for changes to the protocol parameters, the treasury policy or this governance model itself
 
 ## Roles
 
@@ -37,8 +37,8 @@ The governance model for the Mixley protocol.
 
 ## Activation
 
-Governance is activated at MIX token launch. Until then, the team sets the technical direction and the protocol parameters, and decisions are recorded in this repository as proposals that the future governance can amend.
+Governance is activated at MIX token launch. Until then, the team sets the technical direction and the protocol parameters and decisions are recorded in this repository as proposals that the future governance can amend.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+MIT - see [LICENSE](./LICENSE).
